@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+*.env
+**/.env*
+
+# Local state
+node_modules/
+.build/
+dist/
+*.log
+
+# OS
+.DS_Store
